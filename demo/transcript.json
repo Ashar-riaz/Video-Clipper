@@ -1,0 +1,140 @@
+{
+  "fps": 24.0,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.3,
+      "end": 0.51
+    },
+    {
+      "text": "quick",
+      "start": 0.56,
+      "end": 0.8
+    },
+    {
+      "text": "brown",
+      "start": 0.85,
+      "end": 1.08
+    },
+    {
+      "text": "fox",
+      "start": 1.13,
+      "end": 1.32
+    },
+    {
+      "text": "jumps",
+      "start": 1.37,
+      "end": 1.64
+    },
+    {
+      "text": "over",
+      "start": 1.69,
+      "end": 1.91
+    },
+    {
+      "text": "the",
+      "start": 1.96,
+      "end": 2.11
+    },
+    {
+      "text": "lazy",
+      "start": 2.16,
+      "end": 2.4
+    },
+    {
+      "text": "dog.",
+      "start": 2.45,
+      "end": 2.71
+    },
+    {
+      "text": "Meanwhile",
+      "start": 3.13,
+      "end": 3.44
+    },
+    {
+      "text": "the",
+      "start": 3.5,
+      "end": 3.63
+    },
+    {
+      "text": "cat",
+      "start": 3.68,
+      "end": 3.9
+    },
+    {
+      "text": "sleeps",
+      "start": 3.96,
+      "end": 4.25
+    },
+    {
+      "text": "peacefully",
+      "start": 4.3,
+      "end": 4.67
+    },
+    {
+      "text": "in",
+      "start": 4.72,
+      "end": 4.85
+    },
+    {
+      "text": "the",
+      "start": 4.89,
+      "end": 5.01
+    },
+    {
+      "text": "warm",
+      "start": 5.05,
+      "end": 5.28
+    },
+    {
+      "text": "sun.",
+      "start": 5.33,
+      "end": 5.57
+    },
+    {
+      "text": "Suddenly",
+      "start": 6.04,
+      "end": 6.37
+    },
+    {
+      "text": "a",
+      "start": 6.43,
+      "end": 6.53
+    },
+    {
+      "text": "loud",
+      "start": 6.57,
+      "end": 6.79
+    },
+    {
+      "text": "noise",
+      "start": 6.84,
+      "end": 7.11
+    },
+    {
+      "text": "startled",
+      "start": 7.62,
+      "end": 7.92
+    },
+    {
+      "text": "everyone",
+      "start": 7.97,
+      "end": 8.29
+    },
+    {
+      "text": "in",
+      "start": 8.34,
+      "end": 8.46
+    },
+    {
+      "text": "the",
+      "start": 8.5,
+      "end": 8.61
+    },
+    {
+      "text": "room.",
+      "start": 8.65,
+      "end": 8.93
+    }
+  ]
+}

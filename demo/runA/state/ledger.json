@@ -1,0 +1,128 @@
+{
+  "08528a1843165f67": {
+    "end_frame": 134,
+    "output_file": "clip_08528a1843165f67.mp4",
+    "sha256": "9e56cefa53ddab3fb594b828d40f00a3c75a6862538a8130af2042ab9ed7677b",
+    "start_frame": 75,
+    "status": "complete",
+    "words": [
+      "Meanwhile",
+      "the",
+      "cat",
+      "sleeps",
+      "peacefully",
+      "in",
+      "the",
+      "warm",
+      "sun."
+    ]
+  },
+  "0d0fb104efa73862": {
+    "end_frame": 134,
+    "output_file": "clip_0d0fb104efa73862.mp4",
+    "sha256": "452b57a9f2a007ecfaeb0eaa526af0ab5cada82949e427cf85dab411332f3603",
+    "start_frame": 75,
+    "status": "complete",
+    "words": [
+      "Meanwhile",
+      "the",
+      "cat",
+      "sleeps",
+      "peacefully",
+      "in",
+      "the",
+      "warm",
+      "sun."
+    ]
+  },
+  "14e8d737b18e1bee": {
+    "end_frame": 215,
+    "output_file": "clip_14e8d737b18e1bee.mp4",
+    "sha256": "2fa68d4b9ce6cbbf3f11e10efb151d1855c45f00a6349590394dbe4f7ce8ce2e",
+    "start_frame": 182,
+    "status": "complete",
+    "words": [
+      "startled",
+      "everyone",
+      "in",
+      "the",
+      "room."
+    ]
+  },
+  "3de148dc6689d6be": {
+    "end_frame": 171,
+    "output_file": "clip_3de148dc6689d6be.mp4",
+    "sha256": "3191e67906f127549a243f27ffa7a819cbc26d7b14f2aa1423feaccc045d79cc",
+    "start_frame": 144,
+    "status": "complete",
+    "words": [
+      "Suddenly",
+      "a",
+      "loud",
+      "noise"
+    ]
+  },
+  "721b3151baa6df43": {
+    "end_frame": 66,
+    "output_file": "clip_721b3151baa6df43.mp4",
+    "sha256": "6ef676fa3fe6d2977d3c2c3d59c763131200e511fb4698e30a1a95accd2dbe84",
+    "start_frame": 7,
+    "status": "complete",
+    "words": [
+      "The",
+      "quick",
+      "brown",
+      "fox",
+      "jumps",
+      "over",
+      "the",
+      "lazy",
+      "dog."
+    ]
+  },
+  "86b3b2fa0aded0eb": {
+    "end_frame": 65,
+    "output_file": "clip_86b3b2fa0aded0eb.mp4",
+    "sha256": "abf48c0ad6c3965ca65dab146b15c4e0e1879561f7e0c939c5bb1b60b0360d6f",
+    "start_frame": 7,
+    "status": "complete",
+    "words": [
+      "The",
+      "quick",
+      "brown",
+      "fox",
+      "jumps",
+      "over",
+      "the",
+      "lazy",
+      "dog."
+    ]
+  },
+  "9855227b1294e56b": {
+    "end_frame": 171,
+    "output_file": "clip_9855227b1294e56b.mp4",
+    "sha256": "4731a99eaebe42896cfd56de0c5e3f1e335899d01f5d813d2cc9e7cb316fad75",
+    "start_frame": 144,
+    "status": "complete",
+    "words": [
+      "Suddenly",
+      "a",
+      "loud",
+      "noise"
+    ]
+  },
+  "d1f0d5d59c34f017": {
+    "end_frame": 215,
+    "output_file": "clip_d1f0d5d59c34f017.mp4",
+    "sha256": "6c302532f7c5fe3748869c72b87bb041fca010fe4259279323a14fa364b1ed3a",
+    "start_frame": 182,
+    "status": "complete",
+    "words": [
+      "startled",
+      "everyone",
+      "in",
+      "the",
+      "room."
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "clips": [
+    {
+      "clip_id": "08528a1843165f67",
+      "end_frame": 134,
+      "end_time": 5.583333,
+      "num_frames": 59,
+      "output_file": "clip_08528a1843165f67.mp4",
+      "sha256": "9e56cefa53ddab3fb594b828d40f00a3c75a6862538a8130af2042ab9ed7677b",
+      "start_frame": 75,
+      "start_time": 3.125,
+      "text": "Meanwhile the cat sleeps peacefully in the warm sun.",
+      "words": [
+        "Meanwhile",
+        "the",
+        "cat",
+        "sleeps",
+        "peacefully",
+        "in",
+        "the",
+        "warm",
+        "sun."
+      ]
+    },
+    {
+      "clip_id": "14e8d737b18e1bee",
+      "end_frame": 215,
+      "end_time": 8.958333,
+      "num_frames": 33,
+      "output_file": "clip_14e8d737b18e1bee.mp4",
+      "sha256": "2fa68d4b9ce6cbbf3f11e10efb151d1855c45f00a6349590394dbe4f7ce8ce2e",
+      "start_frame": 182,
+      "start_time": 7.583333,
+      "text": "startled everyone in the room.",
+      "words": [
+        "startled",
+        "everyone",
+        "in",
+        "the",
+        "room."
+      ]
+    },
+    {
+      "clip_id": "3de148dc6689d6be",
+      "end_frame": 171,
+      "end_time": 7.125,
+      "num_frames": 27,
+      "output_file": "clip_3de148dc6689d6be.mp4",
+      "sha256": "3191e67906f127549a243f27ffa7a819cbc26d7b14f2aa1423feaccc045d79cc",
+      "start_frame": 144,
+      "start_time": 6.0,
+      "text": "Suddenly a loud noise",
+      "words": [
+        "Suddenly",
+        "a",
+        "loud",
+        "noise"
+      ]
+    },
+    {
+      "clip_id": "721b3151baa6df43",
+      "end_frame": 66,
+      "end_time": 2.75,
+      "num_frames": 59,
+      "output_file": "clip_721b3151baa6df43.mp4",
+      "sha256": "6ef676fa3fe6d2977d3c2c3d59c763131200e511fb4698e30a1a95accd2dbe84",
+      "start_frame": 7,
+      "start_time": 0.291667,
+      "text": "The quick brown fox jumps over the lazy dog.",
+      "words": [
+        "The",
+        "quick",
+        "brown",
+        "fox",
+        "jumps",
+        "over",
+        "the",
+        "lazy",
+        "dog."
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "boundary_after_word": "dog.",
+      "boundary_after_word_index": 8,
+      "gap_seconds": 0.42,
+      "has_punctuation": true,
+      "honored": true,
+      "next_word": "Meanwhile",
+      "reason": "split: punctuation AND pause (0.420s) both indicate a natural break"
+    },
+    {
+      "boundary_after_word": "cat",
+      "boundary_after_word_index": 11,
+      "gap_seconds": 0.06,
+      "has_punctuation": false,
+      "honored": false,
+      "next_word": "sleeps",
+      "reason": "merge override: gap only 0.060s (< 0.35s) and no sentence-ending punctuation after 'cat' -- cutting here would split a fast, mid-clause phrase"
+    },
+    {
+      "boundary_after_word": "sun.",
+      "boundary_after_word_index": 17,
+      "gap_seconds": 0.47,
+      "has_punctuation": true,
+      "honored": true,
+      "next_word": "Suddenly",
+      "reason": "split: punctuation AND pause (0.470s) both indicate a natural break"
+    },
+    {
+      "boundary_after_word": "noise",
+      "boundary_after_word_index": 21,
+      "gap_seconds": 0.51,
+      "has_punctuation": false,
+      "honored": true,
+      "next_word": "startled",
+      "reason": "split: pause of 0.510s >= threshold 0.35s, despite no punctuation"
+    }
+  ],
+  "fps": 24.0,
+  "num_clips": 4,
+  "source_video": "source_video.mp4",
+  "source_video_sha256": "ca5bf22f444f10e695a7d4e28071c3a0c1b720a874e984207e3d17eef8441713",
+  "validation_warnings": []
+}

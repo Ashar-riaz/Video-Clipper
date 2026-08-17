@@ -1,0 +1,26 @@
+{
+  "start_word_index": 0,
+  "end_word_index": 26,
+  "requested_splits": [
+    {
+      "id": "req-1",
+      "end_word_index": 8,
+      "note": "sentence end, long pause -> expect SPLIT"
+    },
+    {
+      "id": "req-2",
+      "end_word_index": 11,
+      "note": "mid-sentence, fast pace, no punctuation -> expect MERGE (override)"
+    },
+    {
+      "id": "req-3",
+      "end_word_index": 17,
+      "note": "sentence end, long pause -> expect SPLIT"
+    },
+    {
+      "id": "req-4",
+      "end_word_index": 21,
+      "note": "no punctuation but long pause -> expect SPLIT"
+    }
+  ]
+}
