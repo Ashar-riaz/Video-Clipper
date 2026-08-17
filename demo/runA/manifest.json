@@ -1,69 +1,12 @@
 {
   "clips": [
     {
-      "clip_id": "08528a1843165f67",
-      "end_frame": 134,
-      "end_time": 5.583333,
-      "num_frames": 59,
-      "output_file": "clip_08528a1843165f67.mp4",
-      "sha256": "9e56cefa53ddab3fb594b828d40f00a3c75a6862538a8130af2042ab9ed7677b",
-      "start_frame": 75,
-      "start_time": 3.125,
-      "text": "Meanwhile the cat sleeps peacefully in the warm sun.",
-      "words": [
-        "Meanwhile",
-        "the",
-        "cat",
-        "sleeps",
-        "peacefully",
-        "in",
-        "the",
-        "warm",
-        "sun."
-      ]
-    },
-    {
-      "clip_id": "14e8d737b18e1bee",
-      "end_frame": 215,
-      "end_time": 8.958333,
-      "num_frames": 33,
-      "output_file": "clip_14e8d737b18e1bee.mp4",
-      "sha256": "2fa68d4b9ce6cbbf3f11e10efb151d1855c45f00a6349590394dbe4f7ce8ce2e",
-      "start_frame": 182,
-      "start_time": 7.583333,
-      "text": "startled everyone in the room.",
-      "words": [
-        "startled",
-        "everyone",
-        "in",
-        "the",
-        "room."
-      ]
-    },
-    {
-      "clip_id": "3de148dc6689d6be",
-      "end_frame": 171,
-      "end_time": 7.125,
-      "num_frames": 27,
-      "output_file": "clip_3de148dc6689d6be.mp4",
-      "sha256": "3191e67906f127549a243f27ffa7a819cbc26d7b14f2aa1423feaccc045d79cc",
-      "start_frame": 144,
-      "start_time": 6.0,
-      "text": "Suddenly a loud noise",
-      "words": [
-        "Suddenly",
-        "a",
-        "loud",
-        "noise"
-      ]
-    },
-    {
-      "clip_id": "721b3151baa6df43",
+      "clip_id": "3279968abeee5905",
       "end_frame": 66,
       "end_time": 2.75,
       "num_frames": 59,
-      "output_file": "clip_721b3151baa6df43.mp4",
-      "sha256": "6ef676fa3fe6d2977d3c2c3d59c763131200e511fb4698e30a1a95accd2dbe84",
+      "output_file": "clip_3279968abeee5905.mp4",
+      "sha256": "813efa576e96db3e07ec9f232c0cdca1d8715b1fef278fc4aee69a83c65303aa",
       "start_frame": 7,
       "start_time": 0.291667,
       "text": "The quick brown fox jumps over the lazy dog.",
@@ -77,6 +20,63 @@
         "the",
         "lazy",
         "dog."
+      ]
+    },
+    {
+      "clip_id": "81a3ec2f03a6fd01",
+      "end_frame": 215,
+      "end_time": 8.958333,
+      "num_frames": 33,
+      "output_file": "clip_81a3ec2f03a6fd01.mp4",
+      "sha256": "fc70340d7d864fa0b6fcbb0b2efc350642d49fcee6e87836c3ae2dc6bfecb823",
+      "start_frame": 182,
+      "start_time": 7.583333,
+      "text": "startled everyone in the room.",
+      "words": [
+        "startled",
+        "everyone",
+        "in",
+        "the",
+        "room."
+      ]
+    },
+    {
+      "clip_id": "c71491d387194d74",
+      "end_frame": 171,
+      "end_time": 7.125,
+      "num_frames": 27,
+      "output_file": "clip_c71491d387194d74.mp4",
+      "sha256": "478f46681af3a249e2fc1025d57ebbada6873212cd1b027b5ff30650325f1658",
+      "start_frame": 144,
+      "start_time": 6.0,
+      "text": "Suddenly a loud noise",
+      "words": [
+        "Suddenly",
+        "a",
+        "loud",
+        "noise"
+      ]
+    },
+    {
+      "clip_id": "c867bc8f219c7d48",
+      "end_frame": 134,
+      "end_time": 5.583333,
+      "num_frames": 59,
+      "output_file": "clip_c867bc8f219c7d48.mp4",
+      "sha256": "ac237a013e581f456f39eb4391daf7579dad7feffa66870d911bab2cdb4bd25d",
+      "start_frame": 75,
+      "start_time": 3.125,
+      "text": "Meanwhile the cat sleeps peacefully in the warm sun.",
+      "words": [
+        "Meanwhile",
+        "the",
+        "cat",
+        "sleeps",
+        "peacefully",
+        "in",
+        "the",
+        "warm",
+        "sun."
       ]
     }
   ],
@@ -121,6 +121,6 @@
   "fps": 24.0,
   "num_clips": 4,
   "source_video": "source_video.mp4",
-  "source_video_sha256": "ca5bf22f444f10e695a7d4e28071c3a0c1b720a874e984207e3d17eef8441713",
+  "source_video_sha256": "a7a06f71f0aa036cafe53f689f6d06c651440f53cbd690254136cf68ac8694b2",
   "validation_warnings": []
 }
